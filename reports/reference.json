@@ -1,0 +1,44 @@
+{
+  "recipe": {
+    "seed": 371,
+    "epochs": 8,
+    "batch": 8192,
+    "torch": "2.4.1+cu121",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti"
+  },
+  "data_sha256": {
+    "train": "cc0f25569dd728de613753a85489d463cbce0f607fc9eb0bf76184ca991587b1",
+    "test": "f2280f016543dbbd61b42c9752b197d2115989fba0d413e5f914f564a2b8aed4"
+  },
+  "validation": {
+    "early": {
+      "ME": 71.6189,
+      "pen_ontime": 0.0,
+      "pen_severe": 3.1914,
+      "B": 71.6189,
+      "A": 74.8103
+    },
+    "late": {
+      "ME": 69.1271,
+      "pen_ontime": 0.0,
+      "pen_severe": 10.0193,
+      "B": 69.1271,
+      "A": 79.1464
+    },
+    "aug": {
+      "ME": 77.8443,
+      "pen_ontime": 0.0,
+      "pen_severe": 4.8131,
+      "B": 77.8443,
+      "A": 82.6574
+    }
+  },
+  "two_window_mean_A": 76.97835,
+  "submission": {
+    "rows": 911415,
+    "mean_hours": 239.64457664920104,
+    "min_hours": 54.07852006366115,
+    "max_hours": 1414.2771394084077,
+    "sha256": "a85cfd843f9b47ab22472b86e1d37439cab818842e57b530200ee582b001e8e6"
+  }
+}
